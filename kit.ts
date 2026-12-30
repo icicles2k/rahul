@@ -1,0 +1,21 @@
+// Everything a command can use, in one import.
+export { AttachmentBuilder, ButtonStyle, ComponentType, PermissionFlagsBits } from 'discord.js';
+export type { Role } from 'discord.js';
+export * from './config.ts';
+export * from './ui.ts';
+export * from './core/args.ts';
+export * from './core/command.ts';
+export * from './core/db.ts';
+export * from './core/discord.ts';
+export * from './core/time.ts';
+export * from './services/automod.ts';
+export * from './services/moderation.ts';
+export * from './templates/event-ban.ts';
+export * from './templates/fun.ts';
+export * from './templates/history.ts';
+export * from './templates/lockdown.ts';
+export * from './templates/pending-list.ts';
+export * from './templates/punishment.ts';
+export * from './templates/review.ts';
+export * from './templates/role.ts';
+export * from './templates/suggest.ts';
