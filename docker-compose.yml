@@ -1,0 +1,10 @@
+# The databases are MongoDB Atlas and Redis Cloud, so only the bot runs here.
+services:
+  bot:
+    build: .
+    init: true
+    restart: unless-stopped
+    env_file: .env
+    # Keeps >addstaff changes when the image is rebuilt.
+    volumes:
+      - ./src/config.ts:/app/src/config.ts
